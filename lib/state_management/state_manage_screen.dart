@@ -27,7 +27,7 @@ class _StateManageScreenState extends State<StateManageScreen> {
         children: [
           Obx(() => Text(
                 "Obx Current Count : ${dataController.count}",
-                style: Theme.of(context).textTheme.headline4,
+                style: Theme.of(context).textTheme.headlineMedium,
               )),
           SizedBox(
             height: 100,
@@ -38,7 +38,7 @@ class _StateManageScreenState extends State<StateManageScreen> {
                     children: [
                       Text(
                         "Getx Name is ${controller.name}",
-                        style: Theme.of(context).textTheme.headline4,
+                        style: Theme.of(context).textTheme.headlineMedium,
                       ),
                       TextField(
                         decoration: InputDecoration(hintText: "Enter Name"),
@@ -50,7 +50,7 @@ class _StateManageScreenState extends State<StateManageScreen> {
                   )),
           Text(
             "Data Count is ${Get.put(NetworkDataController()).dataList.length}",
-            style: Theme.of(context).textTheme.headline4,
+            style: Theme.of(context).textTheme.headlineMedium,
           ),
         ],
       ),
